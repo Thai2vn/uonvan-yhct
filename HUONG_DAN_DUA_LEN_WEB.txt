@@ -1,0 +1,29 @@
+HƯỚNG DẪN ĐƯA EBOOK «BỆNH UỐN VÁN TRONG Y HỌC CỔ TRUYỀN PHƯƠNG ĐÔNG» LÊN WEB
+
+Thư mục này là một trang web tĩnh hoàn chỉnh, gồm file index.html và thư mục assets (hình, phông chữ).
+Trang không cần máy chủ đặc biệt, không cần cơ sở dữ liệu và không gọi tới bất kỳ dịch vụ bên ngoài nào.
+
+CÁCH 1 – NETLIFY DROP (nhanh nhất, miễn phí)
+  1. Giải nén file zip.
+  2. Đăng nhập (hoặc tạo) tài khoản Netlify miễn phí để trang được lưu lâu dài.
+  3. Mở trang https://app.netlify.com/drop và kéo thả thư mục "ebook-uon-van-yhct" vào.
+  4. Sau vài giây sẽ có đường link dạng https://....netlify.app – gửi link này cho học viên.
+     Có thể đổi tên miền con trong mục Site configuration.
+
+CÁCH 2 – GITHUB PAGES (miễn phí)
+  1. Tạo kho (repository) mới, chế độ Public.
+  2. Tải lên toàn bộ nội dung bên trong thư mục: file index.html và thư mục assets.
+  3. Vào Settings → Pages → Build and deployment → Source: Deploy from a branch → chọn nhánh main, thư mục / (root) → Save.
+  4. Sau 1–2 phút trang có địa chỉ https://<tên-tài-khoản>.github.io/<tên-kho>/
+
+CÁCH 3 – MÁY CHỦ WEB CỦA ĐƠN VỊ HOẶC HỆ THỐNG HỌC TẬP TRỰC TUYẾN (LMS, Moodle…)
+  Chép nguyên thư mục lên máy chủ; hoặc tải gói zip lên dạng tài nguyên tệp, giải nén và chọn index.html làm tệp chính.
+
+CÁCH 4 – KHÔNG CẦN MẠNG
+  Dùng file «Bệnh uốn ván trong Y học cổ truyền phương Đông (web).html» (một file duy nhất, đã gói sẵn hình và phông chữ).
+  Mở file bằng trình duyệt Chrome, Edge, Safari hoặc Firefox trên máy tính hay điện thoại.
+
+LƯU Ý
+  - Cập nhật nội dung: thay file index.html và thư mục assets bằng bản mới.
+  - Vị trí đang đọc, cỡ chữ, chế độ màu và kết quả trắc nghiệm chỉ lưu trong trình duyệt của từng học viên; trang không thu thập dữ liệu.
+  - Bản quyền và điều kiện chia sẻ: xem trang «Thông tin xuất bản» trong ebook.
